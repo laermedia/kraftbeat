@@ -1,0 +1,10 @@
+{
+    "manifest_version": 3,
+    "name": "KraftBeat",
+    "version": "1.0",
+    "description": "Entrenamiento por ritmo",
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "permissions": ["storage", "tabs"]
+}

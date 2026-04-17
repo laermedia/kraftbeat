@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>KraftBeat</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div id="configPanel">
+            <h1>KraftBeat</h1>
+
+            <form>
+                <div class="camposForm">
+                    <label>Series</label>
+                    <input class="inputCampo" id="seriesInput" type="number" value="3">
+                </div>
+                <div class="camposForm">
+                    <label>Repeticiones</label>
+                    <input class="inputCampo" id="repsInput" type="number" value="8">
+                </div>
+                <div class="camposForm">
+                    <label>Descanso (s)</label>
+                    <input class="inputCampo" id="restInput" type="number" value="60">
+                </div>
+            </form>
+            <button id="startBtn">Empezar</button>
+        </div>
+
+        <div id="panelBotones" class="hidden">
+            <button id="pauseBtn">Pausar</button>
+            <button id="cancelBtn">Cancelar</button>            
+        </div>
+
+        <div id="finalPanel" class="hidden">
+            <button id="restartBtn">Nuevo ejercicio</button>
+        </div>
+
+        <img id="firma" src="assets/firma.png" alt="LAERMEDIA" style="cursor:pointer;">
+
+        <script src="libraries/p5.min.js"></script>
+        <script src="sketch.js"></script>
+        <script src="popup.js"></script>
+    </body>
+</html>
